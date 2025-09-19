@@ -1,0 +1,21 @@
+C:\GitHub Repositories\PatronState\PatronState\obj\Debug\PatronState.csproj.AssemblyReference.cache
+C:\GitHub Repositories\PatronState\PatronState\obj\Debug\PatronState.Form1.resources
+C:\GitHub Repositories\PatronState\PatronState\obj\Debug\PatronState.Properties.Resources.resources
+C:\GitHub Repositories\PatronState\PatronState\obj\Debug\PatronState.csproj.GenerateResource.cache
+C:\GitHub Repositories\PatronState\PatronState\obj\Debug\PatronState.csproj.CoreCompileInputs.cache
+C:\GitHub Repositories\PatronState\PatronState\bin\Debug\PatronState.exe.config
+C:\GitHub Repositories\PatronState\PatronState\bin\Debug\PatronState.exe
+C:\GitHub Repositories\PatronState\PatronState\bin\Debug\PatronState.pdb
+C:\GitHub Repositories\PatronState\PatronState\obj\Debug\PatronState.exe
+C:\GitHub Repositories\PatronState\PatronState\obj\Debug\PatronState.pdb
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\bin\Debug\PatronState.exe.config
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\bin\Debug\PatronState.exe
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\bin\Debug\PatronState.pdb
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\obj\Debug\PatronState.csproj.AssemblyReference.cache
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\obj\Debug\PatronState.exe.config
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\obj\Debug\PatronState.Form1.resources
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\obj\Debug\PatronState.Properties.Resources.resources
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\obj\Debug\PatronState.csproj.GenerateResource.cache
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\obj\Debug\PatronState.csproj.CoreCompileInputs.cache
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\obj\Debug\PatronState.exe
+C:\Users\1992f\Documents\Matty\UAI\IS\PatronState-main\PatronState-main\PatronState\obj\Debug\PatronState.pdb
